@@ -1,0 +1,45 @@
+name: birdid
+description: Bird call identification for Karnataka, India
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  http: ^1.2.0
+  web_socket_channel: ^2.4.0
+
+  # Audio
+  record: ^5.1.0
+  audioplayers: ^6.1.0
+  file_picker: ^8.0.3
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # UI
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10+1
+
+  # Utils
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+  uuid: ^4.4.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/models/

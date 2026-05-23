@@ -1,0 +1,35 @@
+app = "birdid-api"
+primary_region = "sin"   # Singapore — closest region to Karnataka
+
+[build]
+  dockerfile = "server/Dockerfile"
+
+[env]
+  PORT = "8000"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [http_service.concurrency]
+    type = "requests"
+    hard_limit = 25
+    soft_limit = 20
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1
+
+[mounts]
+  source = "birdid_data"
+  destination = "/data"
+
+# After first deploy, set secrets:
+#   fly secrets set BIRDID_EBIRD_API_KEY=your_key
+#   fly secrets set BIRDID_SPECIES_DB_PATH=/data/birdid.sqlite
+#   fly secrets set BIRDID_CORRECTIONS_DB_PATH=/data/corrections.sqlite

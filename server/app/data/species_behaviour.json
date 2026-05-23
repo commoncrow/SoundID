@@ -1,0 +1,812 @@
+{
+  "Copsychus saularis": {
+    "common_name": "Oriental Magpie-Robin",
+    "habitat": ["gardens", "forest_edge", "scrub", "urban"],
+    "perch": "mid",
+    "diet": "Insects, small invertebrates; forages on ground",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "One of Karnataka's finest songsters. Male: black-and-white with cocked tail. Extremely common in gardens and parks."
+  },
+  "Saxicoloides fulicatus": {
+    "common_name": "Indian Robin",
+    "habitat": ["rocky_areas", "scrub", "open_country", "gardens"],
+    "perch": "low",
+    "diet": "Insects, small reptiles",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Chestnut vent visible when tail is cocked. Male glossy black; female brownish. Common in rocky scrub and gardens."
+  },
+  "Lonchura striata": {
+    "common_name": "White-rumped Munia",
+    "habitat": ["grasslands", "scrub", "cultivated_land", "forest_edge"],
+    "perch": "low",
+    "diet": "Seeds, mainly grass seeds",
+    "breeding_months": [5, 6, 7, 8, 9, 10],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Bright white rump conspicuous in flight. Usually in small flocks, often mixed with other munias."
+  },
+  "Lonchura punctulata": {
+    "common_name": "Scaly-breasted Munia",
+    "habitat": ["grasslands", "cultivated_land", "gardens", "forest_edge"],
+    "perch": "low",
+    "diet": "Seeds, grass seeds, small insects",
+    "breeding_months": [7, 8, 9, 10, 11],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Named for scaly breast pattern. Very common in paddy fields and grasslands. Often in large flocks."
+  },
+  "Euodice malabarica": {
+    "common_name": "Indian Silverbill",
+    "habitat": ["dry_scrub", "grasslands", "cultivated_land"],
+    "perch": "low",
+    "diet": "Seeds, grass seeds",
+    "breeding_months": [9, 10, 11, 12, 1, 2],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Buff-brown body with silvery-white rump and silver bill. Dry open country. Large flocks outside breeding season."
+  },
+  "Ploceus philippinus": {
+    "common_name": "Baya Weaver",
+    "habitat": ["grasslands", "scrub", "cultivated_land", "wetland_edge"],
+    "perch": "low",
+    "diet": "Seeds, insects during breeding",
+    "breeding_months": [6, 7, 8, 9],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Famous for elaborate retort-shaped hanging nests. Breeding males have bright yellow crown. Colonial nester, colonies of dozens of nests in thorny trees."
+  },
+  "Passer domesticus": {
+    "common_name": "House Sparrow",
+    "habitat": ["urban", "suburban", "villages", "cultivated_land"],
+    "perch": "low",
+    "diet": "Seeds, grains, insects, scraps",
+    "breeding_months": [3, 4, 5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "decreasing",
+    "notes": "Once abundant, now declining in urban areas due to loss of nesting sites and insect prey. Nests in crevices of buildings."
+  },
+  "Passer montanus": {
+    "common_name": "Eurasian Tree Sparrow",
+    "habitat": ["urban", "suburban", "cultivated_land"],
+    "perch": "low",
+    "diet": "Seeds, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Chestnut crown and black ear patch distinguish from House Sparrow. Both sexes similar. Less urban-associated."
+  },
+  "Acridotheres tristis": {
+    "common_name": "Common Myna",
+    "habitat": ["urban", "suburban", "cultivated_land", "grasslands"],
+    "perch": "ground",
+    "diet": "Omnivore: insects, fruit, scraps, small vertebrates",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "increasing",
+    "notes": "Bold and noisy. Yellow bill and legs; white wing-patch conspicuous in flight. One of the world's most invasive species outside native range."
+  },
+  "Acridotheres ginginianus": {
+    "common_name": "Bank Myna",
+    "habitat": ["riverbanks", "open_country", "cultivated_land", "grasslands"],
+    "perch": "ground",
+    "diet": "Insects, earthworms, seeds",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Nests in earthen banks. Orange-red bare skin around eye, white tail tips, buff vent distinguish from Common Myna."
+  },
+  "Acridotheres fuscus": {
+    "common_name": "Jungle Myna",
+    "habitat": ["forest_edge", "gardens", "cultivated_land"],
+    "perch": "low",
+    "diet": "Insects, fruit, small vertebrates",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Greyer than Common Myna with orange-based bill. Tuft of feathers at base of bill. Prefers less urban habitats."
+  },
+  "Sturnia pagodarum": {
+    "common_name": "Brahminy Starling",
+    "habitat": ["open_woodland", "gardens", "cultivated_land", "urban"],
+    "perch": "mid",
+    "diet": "Fruit, insects, nectar",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Chestnut body, black head with white streak, yellow bill with blue base. Distinctive crest in breeding season. Often visits fruiting trees."
+  },
+  "Sturnia malabarica": {
+    "common_name": "Chestnut-tailed Starling",
+    "habitat": ["open_woodland", "forest_edge", "gardens"],
+    "perch": "canopy",
+    "diet": "Fruit, nectar, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Silvery-grey head, chestnut wings and tail. Noisy flocks visiting fruiting trees. Partial to Ficus species."
+  },
+  "Gracupica contra": {
+    "common_name": "Asian Pied Starling",
+    "habitat": ["cultivated_land", "gardens", "urban", "wetland_edge"],
+    "perch": "ground",
+    "diet": "Insects, earthworms, fruit",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Black-and-white pied pattern with orange-red bill and facial skin. Often near water. Colonial nester."
+  },
+  "Psittacula krameri": {
+    "common_name": "Rose-ringed Parakeet",
+    "habitat": ["urban", "gardens", "open_woodland", "cultivated_land"],
+    "perch": "canopy",
+    "diet": "Fruit, seeds, blossoms, grain",
+    "breeding_months": [12, 1, 2, 3, 4],
+    "iucn_status": "LC",
+    "population_trend": "increasing",
+    "notes": "Bright green with rose-pink collar in males. Noisy, gregarious. Nests in tree cavities. Can be a serious crop pest."
+  },
+  "Psittacula eupatria": {
+    "common_name": "Alexandrine Parakeet",
+    "habitat": ["forest", "open_woodland", "cultivated_land"],
+    "perch": "canopy",
+    "diet": "Fruit, seeds, blossoms, buds",
+    "breeding_months": [11, 12, 1, 2, 3],
+    "iucn_status": "NT",
+    "population_trend": "decreasing",
+    "notes": "Largest ring-necked parakeet. Large red shoulder patch diagnostic. Near Threatened due to trapping pressure for cage-bird trade."
+  },
+  "Psittacula cyanocephala": {
+    "common_name": "Plum-headed Parakeet",
+    "habitat": ["forest", "open_woodland", "plantations"],
+    "perch": "canopy",
+    "diet": "Fruit, seeds, blossoms, berries",
+    "breeding_months": [12, 1, 2, 3, 4],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male: stunning plum-purple head. Female: grey-blue head. Forest species, quieter than other parakeets."
+  },
+  "Pavo cristatus": {
+    "common_name": "Indian Peafowl",
+    "habitat": ["forest_edge", "open_woodland", "cultivated_land", "scrub"],
+    "perch": "canopy",
+    "diet": "Seeds, insects, small reptiles, berries",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "National bird of India. Male's train exceeds 2m. Loud meow-like call audible at great distances. Roosts in tall trees."
+  },
+  "Gallus gallus": {
+    "common_name": "Red Junglefowl",
+    "habitat": ["forest", "forest_edge", "bamboo", "scrub"],
+    "perch": "low",
+    "diet": "Seeds, insects, berries, small vertebrates",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "decreasing",
+    "notes": "Wild ancestor of domestic chicken. Found in dense undergrowth near forest. Hybridises with domestic chickens in disturbed areas."
+  },
+  "Gallus sonneratii": {
+    "common_name": "Grey Junglefowl",
+    "habitat": ["deciduous_forest", "bamboo", "scrub"],
+    "perch": "low",
+    "diet": "Seeds, berries, insects, small vertebrates",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Endemic to peninsular India. Male has grey-spotted plumage with orange-yellow hackles. State game bird of Karnataka."
+  },
+  "Alcedo atthis": {
+    "common_name": "Common Kingfisher",
+    "habitat": ["wetlands", "rivers", "lakes", "streams", "ponds"],
+    "perch": "low",
+    "diet": "Fish, aquatic invertebrates",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Brilliant blue and orange plumage. Plunges for fish from low perches. Excavates nest tunnel in earthen banks. Indicator of clean water."
+  },
+  "Pelargopsis capensis": {
+    "common_name": "Stork-billed Kingfisher",
+    "habitat": ["forest_streams", "rivers", "mangroves", "wetlands"],
+    "perch": "mid",
+    "diet": "Fish, frogs, lizards, crabs",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Largest kingfisher in the region. Massive red bill, brown head, turquoise back. Loud laughing call. Requires forest near water."
+  },
+  "Halcyon smyrnensis": {
+    "common_name": "White-throated Kingfisher",
+    "habitat": ["urban", "gardens", "wetlands", "cultivated_land", "forest_edge"],
+    "perch": "mid",
+    "diet": "Large insects, small vertebrates, fish",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Brilliant turquoise-blue, chestnut head, white throat. Most familiar kingfisher. Not strictly tied to water. Loud laughing call."
+  },
+  "Merops orientalis": {
+    "common_name": "Green Bee-eater",
+    "habitat": ["open_country", "scrub", "cultivated_land", "forest_edge"],
+    "perch": "low",
+    "diet": "Bees, wasps, other flying insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Slender green with long central tail feathers. Perches on wires and low bushes. Nests in earthen banks. De-stings bees before swallowing."
+  },
+  "Merops philippinus": {
+    "common_name": "Blue-tailed Bee-eater",
+    "habitat": ["open_woodland", "cultivated_land", "wetland_edge"],
+    "perch": "mid",
+    "diet": "Bees, dragonflies, large insects",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Larger than Green Bee-eater; blue tail, yellow throat, chestnut mantle. Often near water. Migrant in parts of Karnataka."
+  },
+  "Merops leschenaulti": {
+    "common_name": "Chestnut-headed Bee-eater",
+    "habitat": ["forest_edge", "open_woodland", "plantations"],
+    "perch": "mid",
+    "diet": "Bees, wasps, hornets, butterflies",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Chestnut head and back, green wings, yellow throat with blue breast-band. Forest-associated; Western Ghats and foothills."
+  },
+  "Coracias benghalensis": {
+    "common_name": "Indian Roller",
+    "habitat": ["open_country", "cultivated_land", "scrub", "forest_edge"],
+    "perch": "mid",
+    "diet": "Large insects, small reptiles, frogs, rodents",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "State bird of Karnataka. Stunning turquoise-blue in flight. Perches conspicuously on wires and posts. Performs dramatic rolling display flight."
+  },
+  "Upupa epops": {
+    "common_name": "Eurasian Hoopoe",
+    "habitat": ["open_country", "cultivated_land", "gardens", "forest_edge"],
+    "perch": "ground",
+    "diet": "Insects, larvae, earthworms, small reptiles",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Unmistakable erectile orange-buff crest tipped black. Probes soil with long bill. Nests in tree holes. Foul-smelling nest secretions deter predators."
+  },
+  "Ocyceros birostris": {
+    "common_name": "Indian Grey Hornbill",
+    "habitat": ["open_woodland", "urban_trees", "gardens", "forest_edge"],
+    "perch": "canopy",
+    "diet": "Fruit (especially figs), insects, small vertebrates",
+    "breeding_months": [3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Most common hornbill in urban areas. Grey-brown with casque on bill. Female sealed in tree cavity during nesting; male feeds through narrow slit."
+  },
+  "Anthracoceros coronatus": {
+    "common_name": "Malabar Pied Hornbill",
+    "habitat": ["forest", "forest_edge", "moist_deciduous"],
+    "perch": "canopy",
+    "diet": "Fruit (figs dominant), insects, small vertebrates",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "NT",
+    "population_trend": "decreasing",
+    "notes": "Large black-and-white hornbill. Requires large fruiting trees and old trees for nesting. Forest-dependent. Near Threatened due to habitat loss."
+  },
+  "Psilopogon haemacephalus": {
+    "common_name": "Coppersmith Barbet",
+    "habitat": ["urban_trees", "gardens", "open_woodland"],
+    "perch": "canopy",
+    "diet": "Fruit, especially figs and banyan; some insects",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Named for incessant 'tuk-tuk-tuk' call resembling a coppersmith at work. Red forehead and throat patches. Excavates nest holes in dead branches."
+  },
+  "Psilopogon zeylanicus": {
+    "common_name": "Brown-headed Barbet",
+    "habitat": ["forest", "forest_edge", "plantations", "gardens"],
+    "perch": "canopy",
+    "diet": "Fruit, figs; some insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Larger than Coppersmith Barbet. Streaked brown head, orange-yellow around eye. Loud rattling call. Common in wooded areas."
+  },
+  "Psilopogon viridis": {
+    "common_name": "White-cheeked Barbet",
+    "habitat": ["forest", "coffee_plantations", "gardens", "urban_trees"],
+    "perch": "canopy",
+    "diet": "Fruit, figs; some insects",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Endemic to Western Ghats and peninsular India. White supercilium and cheek stripe diagnostic. Loud 'kutroo-kutroo' call. Very common in Bengaluru."
+  },
+  "Dendrocopos nanus": {
+    "common_name": "Brown-capped Pygmy Woodpecker",
+    "habitat": ["open_woodland", "gardens", "scrub"],
+    "perch": "mid",
+    "diet": "Insects, larvae in bark",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Smallest woodpecker in Karnataka. Brown cap (not crimson). Quick darting movements. Often joins mixed foraging flocks."
+  },
+  "Picus chlorolophus": {
+    "common_name": "Lesser Yellownape",
+    "habitat": ["forest", "open_woodland", "bamboo"],
+    "perch": "mid",
+    "diet": "Ants, larvae, insects",
+    "breeding_months": [3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Green woodpecker with distinctive yellow nape. Male has red forehead. Often joins mixed flocks. Western Ghats forests."
+  },
+  "Micropternus brachyurus": {
+    "common_name": "Rufous Woodpecker",
+    "habitat": ["forest", "open_woodland", "forest_edge"],
+    "perch": "mid",
+    "diet": "Arboreal ants and larvae (specialist)",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "All-rufous woodpecker. Specialises in excavating arboreal ant nests (Crematogaster) for breeding. Male has red streak below eye."
+  },
+  "Dinopium benghalense": {
+    "common_name": "Black-rumped Flameback",
+    "habitat": ["open_woodland", "gardens", "urban_trees", "cultivated_land"],
+    "perch": "mid",
+    "diet": "Ants, termites, insects, larvae",
+    "breeding_months": [3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Most common woodpecker in Karnataka's urban areas. Golden-yellow back, black rump, red crest (male). Loud laughing call."
+  },
+  "Chrysocolaptes guttacristatus": {
+    "common_name": "Greater Flameback",
+    "habitat": ["forest", "open_woodland", "large_gardens"],
+    "perch": "mid",
+    "diet": "Insects, larvae, ants",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Largest woodpecker in Karnataka. Crimson back, spotted underparts, powerful drumming. Male has red crest. Found in forests and large wooded areas."
+  },
+  "Apus pacificus": {
+    "common_name": "Fork-tailed Swift",
+    "habitat": ["aerial", "open_sky"],
+    "perch": "aerial",
+    "diet": "Aerial insects, flies, small beetles",
+    "breeding_months": [],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Migrant. Deeply forked tail visible in good views. White rump. Gregarious; often in large screaming flocks during migration."
+  },
+  "Cypsiurus balasiensis": {
+    "common_name": "Asian Palm Swift",
+    "habitat": ["urban", "gardens", "near_palms"],
+    "perch": "aerial",
+    "diet": "Aerial insects",
+    "breeding_months": [3, 4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Tiny pale swift strongly associated with palm trees (Borassus, Areca, Caryota). Glues nest to underside of hanging palm leaf with saliva."
+  },
+  "Aerodramus unicolor": {
+    "common_name": "Indian Swiftlet",
+    "habitat": ["aerial", "near_cliffs", "hills"],
+    "perch": "aerial",
+    "diet": "Aerial insects",
+    "breeding_months": [11, 12, 1, 2, 3],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Uniform dark brownish-grey. Nests in caves and cliff faces. Uses echolocation — unique among swifts. Common over Western Ghats."
+  },
+  "Hirundo rustica": {
+    "common_name": "Barn Swallow",
+    "habitat": ["open_country", "cultivated_land", "wetland_edge", "urban"],
+    "perch": "low",
+    "diet": "Aerial insects",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "decreasing",
+    "notes": "Long forked tail streamers in adult. Both a resident breeder and abundant winter visitor in Karnataka."
+  },
+  "Cecropis daurica": {
+    "common_name": "Red-rumped Swallow",
+    "habitat": ["open_country", "hills", "near_cliffs"],
+    "perch": "low",
+    "diet": "Aerial insects",
+    "breeding_months": [3, 4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Rufous-orange rump and nape distinctive. Constructs flask-shaped mud nest under bridges and overhangs. Common resident throughout Karnataka."
+  },
+  "Hirundo smithii": {
+    "common_name": "Wire-tailed Swallow",
+    "habitat": ["rivers", "wetlands", "open_country"],
+    "perch": "low",
+    "diet": "Aerial insects",
+    "breeding_months": [3, 4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Wire-like tail projections diagnostic. Chestnut cap, white underparts. Usually near rivers. Builds cup nest on rock faces and bridges."
+  },
+  "Delichon dasypus": {
+    "common_name": "Asian House Martin",
+    "habitat": ["hills", "open_country", "urban"],
+    "perch": "aerial",
+    "diet": "Aerial insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "White rump, shorter tail than swallows. Black above, white below. Gregarious. Common in hills and over cities."
+  },
+  "Mirafra erythroptera": {
+    "common_name": "Indian Bush Lark",
+    "habitat": ["open_grasslands", "fallow_fields", "scrub"],
+    "perch": "ground",
+    "diet": "Seeds, insects",
+    "breeding_months": [3, 4, 5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Rufous wing-panel visible in flight is diagnostic. Streaky brown. Delivers song-flight. Ground-nester. Common in open country."
+  },
+  "Eremopterix griseus": {
+    "common_name": "Ashy-crowned Sparrow-Lark",
+    "habitat": ["dry_grasslands", "desert_scrub", "fallow_fields"],
+    "perch": "ground",
+    "diet": "Seeds, insects",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male: ashy-white crown and black underparts. Female: cryptic. Large flocks in non-breeding season on dry Deccan plateau."
+  },
+  "Galerida cristata": {
+    "common_name": "Crested Lark",
+    "habitat": ["open_country", "roadsides", "dry_scrub", "cultivated_land"],
+    "perch": "ground",
+    "diet": "Seeds, insects",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Permanent crest diagnostic. Common on roadsides and in open, dusty country. Melodious song."
+  },
+  "Alauda gulgula": {
+    "common_name": "Oriental Skylark",
+    "habitat": ["open_grasslands", "cultivation", "fallow_fields"],
+    "perch": "ground",
+    "diet": "Seeds, insects",
+    "breeding_months": [3, 4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Delivers sustained spiralling song-flight. Streaky brown with short crest. Difficult to distinguish from Crested Lark on ground."
+  },
+  "Prinia inornata": {
+    "common_name": "Plain Prinia",
+    "habitat": ["grasslands", "scrub", "wetland_edge", "cultivated_land"],
+    "perch": "low",
+    "diet": "Insects, spiders",
+    "breeding_months": [4, 5, 6, 7, 8, 9],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Nondescript brownish warbler with long cocked tail. Skulks in dense grassland and scrub. Common around wetland edges."
+  },
+  "Prinia sylvatica": {
+    "common_name": "Jungle Prinia",
+    "habitat": ["scrub", "dry_forest_edge", "grassland_scrub"],
+    "perch": "low",
+    "diet": "Insects",
+    "breeding_months": [5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Browner than Plain Prinia with dark loral stripe. Prefers drier, scrubby habitat. Loud 'tee-wit-tee' call."
+  },
+  "Prinia socialis": {
+    "common_name": "Ashy Prinia",
+    "habitat": ["gardens", "scrub", "forest_edge", "urban"],
+    "perch": "low",
+    "diet": "Insects, spiders, small berries",
+    "breeding_months": [4, 5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Grey above, rufous-washed flanks. Very common in urban gardens throughout Karnataka. Familiar scolding call."
+  },
+  "Prinia flaviventris": {
+    "common_name": "Yellow-bellied Prinia",
+    "habitat": ["tall_grassland", "wetland_edge", "reed_beds"],
+    "perch": "low",
+    "diet": "Insects",
+    "breeding_months": [6, 7, 8, 9],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Bright yellow underparts diagnostic. Prefers tall grasses and reeds near water. Thin buzzing call."
+  },
+  "Orthotomus sutorius": {
+    "common_name": "Common Tailorbird",
+    "habitat": ["gardens", "scrub", "forest_edge", "urban"],
+    "perch": "low",
+    "diet": "Insects, spiders, small berries",
+    "breeding_months": [4, 5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Sews large leaves together with plant fibre to conceal nest. Rufous cap, long cocked tail in breeding males. Loud 'tuwee-tuwee' call. Very common in gardens."
+  },
+  "Acrocephalus dumetorum": {
+    "common_name": "Blyth's Reed Warbler",
+    "habitat": ["scrub", "gardens", "reed_beds"],
+    "perch": "low",
+    "diet": "Insects",
+    "breeding_months": [],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Winter visitor. Dull brown, plain-faced reed warbler. Best identified by call. Common winter visitor to Karnataka scrub and gardens."
+  },
+  "Acrocephalus stentoreus": {
+    "common_name": "Clamorous Reed Warbler",
+    "habitat": ["reed_beds", "wetland_edge", "tall_grass"],
+    "perch": "low",
+    "diet": "Insects",
+    "breeding_months": [5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Large reed warbler with very loud, varied song. Skulks in reeds but sings from exposed perches. Common near wetlands and rivers."
+  },
+  "Cisticola juncidis": {
+    "common_name": "Zitting Cisticola",
+    "habitat": ["grasslands", "cultivated_land", "wetland_edge"],
+    "perch": "low",
+    "diet": "Insects, spiders",
+    "breeding_months": [5, 6, 7, 8, 9],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Named for 'zit-zit-zit' call in undulating song-flight. Heavily streaked, short-tailed. Stitches grass blades together for nest cup."
+  },
+  "Cisticola exilis": {
+    "common_name": "Golden-headed Cisticola",
+    "habitat": ["tall_grassland", "reed_beds", "cultivated_land"],
+    "perch": "low",
+    "diet": "Insects",
+    "breeding_months": [6, 7, 8, 9],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Breeding male has golden-yellow head. Prefers taller grassland than Zitting Cisticola. Similar habits."
+  },
+  "Cinnyris asiaticus": {
+    "common_name": "Purple Sunbird",
+    "habitat": ["gardens", "urban", "forest_edge", "scrub"],
+    "perch": "mid",
+    "diet": "Nectar, insects, spiders",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male breeding plumage: glossy purple-black. Eclipse: streaked below with purple stripe. Female olive-yellow. Very common in gardens."
+  },
+  "Cinnyris lotenius": {
+    "common_name": "Loten's Sunbird",
+    "habitat": ["gardens", "forest_edge", "urban"],
+    "perch": "mid",
+    "diet": "Nectar, insects",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Very similar to Purple Sunbird. Distinguished by longer, more decurved bill and maroon-chestnut breast-band in male."
+  },
+  "Cinnyris minimus": {
+    "common_name": "Small Sunbird",
+    "habitat": ["forest", "forest_edge", "gardens"],
+    "perch": "mid",
+    "diet": "Nectar, insects",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Tiny sunbird. Male: olive-green with metallic green crown and breast-band. Western Ghats and east coast."
+  },
+  "Aethopyga siparaja": {
+    "common_name": "Crimson Sunbird",
+    "habitat": ["forest", "forest_edge", "gardens"],
+    "perch": "mid",
+    "diet": "Nectar, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male: brilliant crimson head, back, and breast. One of Karnataka's most colourful birds. Found in forest and wooded gardens."
+  },
+  "Dicaeum erythrorhynchos": {
+    "common_name": "Pale-billed Flowerpecker",
+    "habitat": ["forest", "gardens", "forest_edge"],
+    "perch": "canopy",
+    "diet": "Berries (especially mistletoe), nectar, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Tiny, olive-grey bird with pinkish bill. Key disperser of mistletoe seeds. High-pitched 'chik-chik' call. Easy to overlook."
+  },
+  "Dicaeum agile": {
+    "common_name": "Thick-billed Flowerpecker",
+    "habitat": ["forest", "gardens", "plantations"],
+    "perch": "canopy",
+    "diet": "Berries, mistletoe, small fruits",
+    "breeding_months": [2, 3, 4, 5],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Olive-grey with streaked underparts. Heavier bill than Pale-billed. Important seed-disperser for hemi-parasitic plants."
+  },
+  "Pericrocotus divaricatus": {
+    "common_name": "Ashy Minivet",
+    "habitat": ["open_woodland", "gardens", "forest_edge"],
+    "perch": "canopy",
+    "diet": "Insects, caterpillars",
+    "breeding_months": [],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Winter visitor. Grey-and-white minivet. Males greyish-white, females yellow-tinged. Often in mixed foraging flocks in canopy."
+  },
+  "Pericrocotus flammeus": {
+    "common_name": "Scarlet Minivet",
+    "habitat": ["forest", "open_woodland", "forest_edge"],
+    "perch": "canopy",
+    "diet": "Insects, caterpillars",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male: brilliant scarlet and black. Female: yellow and black. Noisy flocks moving through canopy. One of Karnataka's most gorgeous forest birds."
+  },
+  "Iole indica": {
+    "common_name": "Yellow-browed Bulbul",
+    "habitat": ["forest", "forest_edge", "plantations"],
+    "perch": "mid",
+    "diet": "Fruit, berries, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Yellow below, olive-green above with yellow supercilium. Western Ghats forest bulbul. Loud musical calls from mid-storey."
+  },
+  "Pycnonotus cafer": {
+    "common_name": "Red-vented Bulbul",
+    "habitat": ["urban", "gardens", "forest_edge", "scrub", "cultivated_land"],
+    "perch": "mid",
+    "diet": "Fruit, berries, insects, nectar",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "increasing",
+    "notes": "Most common bulbul in Karnataka. Red vent diagnostic. Noisy and bold. Scaly black-and-brown plumage. Very adaptable to human environments."
+  },
+  "Pycnonotus jocosus": {
+    "common_name": "Red-whiskered Bulbul",
+    "habitat": ["urban", "gardens", "forest_edge", "hill_stations"],
+    "perch": "mid",
+    "diet": "Fruit, berries, insects, nectar",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Tall pointed black crest, red ear-patch (whisker), red vent. Common in gardens. More associated with wetter habitats and hills."
+  },
+  "Pycnonotus luteolus": {
+    "common_name": "White-browed Bulbul",
+    "habitat": ["dry_scrub", "dry_forest_edge", "gardens"],
+    "perch": "low",
+    "diet": "Fruit, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Yellowish-olive with white supercilium and yellow vent. Prefers dry scrub. Characteristic of Karnataka's dry Deccan plateau."
+  },
+  "Pycnonotus melanicterus": {
+    "common_name": "Black-crested Bulbul",
+    "habitat": ["forest", "forest_edge", "moist_woodland"],
+    "perch": "mid",
+    "diet": "Fruit, berries, insects",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Striking black crest and head, yellow body. Forest bulbul. Prefers wetter and denser forest than Red-vented."
+  },
+  "Pomatorhinus horsfieldii": {
+    "common_name": "Indian Scimitar Babbler",
+    "habitat": ["forest_undergrowth", "bamboo", "dense_scrub"],
+    "perch": "low",
+    "diet": "Insects, berries, small invertebrates",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Long curved bill for probing leaf litter. Brown above, white below with chestnut flanks. Distinctive 'poop-poop' duet. Western Ghats endemic."
+  },
+  "Argya affinis": {
+    "common_name": "Yellow-billed Babbler",
+    "habitat": ["gardens", "scrub", "forest_edge", "urban"],
+    "perch": "low",
+    "diet": "Insects, berries, small vertebrates",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Whitish-streaked head, yellow bill. Gregarious, in noisy parties. The southern counterpart of Jungle Babbler. Very common in gardens."
+  },
+  "Argya striata": {
+    "common_name": "Jungle Babbler",
+    "habitat": ["gardens", "forest_edge", "scrub", "urban"],
+    "perch": "low",
+    "diet": "Insects, berries, scraps",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Known as 'Seven Sisters' — almost always in groups of ~7. Quarrelsome within group. Yellow bill, scruffy brown plumage. Ground forager."
+  },
+  "Argya caudata": {
+    "common_name": "Common Babbler",
+    "habitat": ["dry_scrub", "open_grassland", "thorn_scrub"],
+    "perch": "low",
+    "diet": "Insects, seeds",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Slender with long graduated tail. Streaky brown. Prefers open, dry scrubby habitats. Often cocks and fans tail."
+  },
+  "Argya malcolmi": {
+    "common_name": "Large Grey Babbler",
+    "habitat": ["dry_scrub", "thorn_forest", "open_woodland"],
+    "perch": "low",
+    "diet": "Insects, berries",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Largest grey babbler. White outer tail feathers visible in flight. Noisy parties. Prefers dry, scrubby habitat on Deccan plateau."
+  },
+  "Turdoides caudatus": {
+    "common_name": "Common Babbler",
+    "habitat": ["dry_scrub", "thorn_scrub", "grassland"],
+    "perch": "low",
+    "diet": "Insects, seeds",
+    "breeding_months": [4, 5, 6, 7, 8],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Pale, lightly streaked, long tail. Prefers scrubby and thorny areas in drier zones of Karnataka."
+  },
+  "Zoothera citrina": {
+    "common_name": "Orange-headed Thrush",
+    "habitat": ["forest_undergrowth", "gardens", "bamboo"],
+    "perch": "low",
+    "diet": "Earthworms, insects, berries",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Stunningly orange-headed male. Skulky ground forager. Beautiful fluty song. Gardens with leaf litter and dense ground cover."
+  },
+  "Turdus simillimus": {
+    "common_name": "Indian Blackbird",
+    "habitat": ["shola_forest", "gardens", "hill_stations"],
+    "perch": "mid",
+    "diet": "Earthworms, berries, insects",
+    "breeding_months": [4, 5, 6, 7],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male dark brown-black, female brown. Commonest in higher elevation forests of Western Ghats. Rich, melodious song at dawn and dusk."
+  },
+  "Myophonus horsfieldii": {
+    "common_name": "Malabar Whistling-Thrush",
+    "habitat": ["forest_streams", "rocky_streams", "hill_stations"],
+    "perch": "mid",
+    "diet": "Crabs, molluscs, insects, frogs",
+    "breeding_months": [3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Endemic to Western Ghats. Glossy blue-black with vivid blue shoulder patch. Loud, flute-like whistling song at dawn. Associated with rocky forest streams."
+  },
+  "Nectarinia zeylonica": {
+    "common_name": "Purple-rumped Sunbird",
+    "habitat": ["gardens", "forest_edge", "urban", "scrub"],
+    "perch": "mid",
+    "diet": "Nectar, insects, spiders",
+    "breeding_months": [2, 3, 4, 5, 6],
+    "iucn_status": "LC",
+    "population_trend": "stable",
+    "notes": "Male: crimson breast, yellow belly, purple rump. One of the most common sunbirds in Karnataka. Female yellow-green. Visits Hibiscus, Ixora, Callistemon."
+  }
+}

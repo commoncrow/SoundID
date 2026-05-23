@@ -1,0 +1,23 @@
+sample_rate: 48000
+n_fft: 1024
+hop_length: 512
+n_mels: 128
+fmin: 300
+fmax: 15000
+segment_duration: 3.0
+overlap: 0.5
+
+pcen:
+  gain: 0.98
+  bias: 2.0
+  power: 0.5
+  time_constant: 0.4
+  eps: 1.0e-6
+
+augmentation:
+  time_mask_param: 40
+  freq_mask_param: 20
+  num_time_masks: 2
+  num_freq_masks: 2
+  noise_mix_prob: 0.3
+  noise_mix_snr_db: [5, 20]

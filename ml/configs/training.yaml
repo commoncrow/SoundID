@@ -1,0 +1,45 @@
+model:
+  backbone: efficientnet_b1
+  embedding_dim: 1024
+  dropout: 0.3
+
+training:
+  batch_size: 64
+  num_workers: 4
+  max_epochs: 50
+  patience: 10
+
+  phase1:
+    epochs: 5
+    lr: 1.0e-3
+    freeze_backbone: true
+
+  phase2:
+    epochs: 45
+    lr: 1.0e-4
+    freeze_backbone: false
+
+  optimizer:
+    type: AdamW
+    weight_decay: 1.0e-4
+
+  scheduler:
+    type: cosine
+    eta_min: 1.0e-6
+
+  focal_loss:
+    gamma: 2.0
+    alpha: null
+
+  mixed_precision: true
+
+data:
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  min_samples_per_class: 10
+
+paths:
+  data_dir: ml/data/processed
+  models_dir: models
+  logs_dir: logs

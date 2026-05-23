@@ -47,15 +47,16 @@ def export_onnx(model: BirdIDModel, out: Path, input_shape: tuple[int, ...]) -> 
         input_names=["spectrogram"],
         output_names=["logits"],
         dynamic_axes={"spectrogram": {0: "batch"}, "logits": {0: "batch"}},
+        dynamo=False,   # use the stable TorchScript-based exporter
     )
-    log.info(f"ONNX saved → {out}")
+    log.info(f"ONNX saved: {out}")
 
 
 def export_torchscript(model: BirdIDModel, out: Path, input_shape: tuple[int, ...]) -> None:
     dummy = torch.zeros(1, *input_shape)
     traced = torch.jit.trace(model, dummy)
     traced.save(str(out))
-    log.info(f"TorchScript saved → {out}")
+    log.info(f"TorchScript saved: {out}")
 
 
 def export_tflite(

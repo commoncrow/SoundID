@@ -68,8 +68,8 @@ async def submit_correction(
 
     log.info(
         f"correction #{row_id}: "
-        f"{body.predicted_species!r} → {body.correct_species!r} "
-        f"(conf={body.confidence:.2f if body.confidence else 'n/a'})"
+        f"{body.predicted_species!r} -> {body.correct_species!r} "
+        f"(conf={f'{body.confidence:.2f}' if body.confidence is not None else 'n/a'})"
     )
 
     return CorrectionResponse(id=row_id, session_id=session_id, accepted=True)

@@ -27,13 +27,12 @@ import logging
 import time
 
 import numpy as np
-from fastapi import APIRouter, Depends, WebSocket, WebSocketDisconnect
+from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 
 from server.app.config import get_audio_config, get_settings
 from server.app.core.audio import audio_to_batch
 from server.app.core.noise_gate import NoiseGate
 from server.app.core.predictor import BirdPredictor
-from server.app.dependencies import get_predictor
 
 log = logging.getLogger(__name__)
 router = APIRouter()
@@ -43,11 +42,9 @@ _FLOAT32_BYTES = 4
 
 
 @router.websocket("/stream")
-async def stream(
-    websocket: WebSocket,
-    predictor: BirdPredictor = Depends(get_predictor),
-) -> None:
+async def stream(websocket: WebSocket) -> None:
     await websocket.accept()
+    predictor: BirdPredictor = websocket.app.state.predictor
     settings = get_settings()
     audio_cfg = get_audio_config()
 

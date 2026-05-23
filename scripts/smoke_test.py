@@ -15,6 +15,8 @@ Usage (from project root):
 from __future__ import annotations
 
 import argparse
+import asyncio
+import json
 import sys
 import tempfile
 import time
@@ -202,11 +204,71 @@ def test_training_dryrun() -> bool:
 
 
 # ---------------------------------------------------------------------------
+# Test 5 -- WebSocket /stream (requires server running on localhost:8000)
+# ---------------------------------------------------------------------------
+def test_websocket(base_url: str = "ws://127.0.0.1:8000") -> bool:
+    try:
+        import websockets  # noqa: PLC0415
+    except ImportError:
+        print("  [SKIP] WebSocket: websockets package not installed")
+        return True
+
+    SR = 48_000
+    CHUNK = 4_800
+    TOTAL = SR * 4
+    t = np.arange(TOTAL, dtype=np.float32) / SR
+    audio = (0.4 * np.sin(2 * np.pi * 3000 * t)).astype(np.float32)
+
+    async def _run() -> list[dict]:
+        results: list[dict] = []
+        ws_url = f"{base_url}/stream"
+        async with websockets.connect(ws_url) as ws:
+            await ws.send("ping")
+            pong = await asyncio.wait_for(ws.recv(), timeout=5)
+            assert pong == "pong", f"Expected pong, got {pong!r}"
+
+            async def _send():
+                for start in range(0, TOTAL, CHUNK):
+                    await ws.send(audio[start : start + CHUNK].tobytes())
+                    await asyncio.sleep(CHUNK / SR)
+
+            async def _recv():
+                while True:
+                    try:
+                        msg = await asyncio.wait_for(ws.recv(), timeout=10)
+                        results.append(json.loads(msg))
+                    except asyncio.TimeoutError:
+                        break
+
+            await asyncio.gather(_send(), _recv())
+            await ws.send("close")
+        return results
+
+    try:
+        results = asyncio.run(_run())
+        with_preds = [r for r in results if r.get("predictions")]
+        ok = len(with_preds) > 0
+        top = with_preds[0]["predictions"][0] if with_preds else {}
+        return _result(
+            "WebSocket /stream: ping + PCM stream + predictions",
+            ok,
+            f"{len(results)} responses, top={top.get('species','?')} ({top.get('confidence',0):.3f})" if ok else "no predictions received",
+        )
+    except Exception as e:
+        msg = str(e)
+        if "10061" in msg or "refused" in msg.lower() or "connect" in msg.lower():
+            print("  [SKIP] WebSocket: server not running on localhost:8000")
+            return True
+        return _result("WebSocket /stream", False, msg)
+
+
+# ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 def main() -> None:
     parser = argparse.ArgumentParser(description="BirdID pipeline smoke test")
     parser.add_argument("--skip-training", action="store_true", help="Skip training dry-run")
+    parser.add_argument("--with-server", action="store_true", help="Include WebSocket test (requires running server)")
     args = parser.parse_args()
 
     print("\n=== BirdID Smoke Test ===\n")
@@ -219,6 +281,8 @@ def main() -> None:
     ]
     if not args.skip_training:
         results.append(test_training_dryrun())
+    if args.with_server:
+        results.append(test_websocket())
 
     passed = sum(results)
     total = len(results)
